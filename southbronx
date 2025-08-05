@@ -1,0 +1,2 @@
+wait("0,2")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/BOTHAN1/SB.lua/refs/heads/main/southbronx.lua"))()
